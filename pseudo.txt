@@ -1,0 +1,116 @@
+Task 1.1: An algorithm that asks a user to enter a positive number repeatedly until
+the user enters a zero value, then determines and outputs the largest of
+the numbers that were entered:
+
+
+Steps followed:
+-----------------------------------------------------------------------------------------------------------------------------------------
+Variable		|		Input		|		Condition or Loop			|	Output		|
+----------------------------------------------------------------------------------------------------------------------------------------|
+Largest number		|	Positive number	(>0)	|enter positvie number repeatedly until user enters 0	|
+			|				|If number = 0, stop					|Print largest number	|
+			|				|If number > 0, store and compare the numbers		| 			|
+			|				|Then determine the largest number			|			|
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+Answer:
+
+Request user to enter a number > 0
+	If number is = 0
+		stop input
+	Else number is > 0 
+		store and ask user to input again
+Compare all the positive numbers
+Then determine the largest number
+Print the largest number
+
+
+
+Task 1.2: An algorithm that requests a user to input their name and then stores
+their name in a variable called first_name. Subsequently, the algorithm
+should print out first_name along with the phrase “Hello, World”.
+
+Steps followed:
+----------------------------------------------------------------------------------------------------------------------------------------
+Variable		|		Input		|		Condition or Loop	|	Output				|
+----------------------------------------------------------------------------------------------------------------------------------------|
+first_name		|	user's name		|enter user name			|Print first name, with Hello World	|
+			|				|Store under first_name		-----------------------------------------------------------------------------------------------------------------------------------------
+
+Answer:
+
+Request username
+	Store username under a variable called "first_name"
+Thereafter, print first_name " + , Hello World"
+
+
+
+Task 1.3: An algorithm that reads an arbitrary number of integers and then returns
+their arithmetic average.
+
+
+
+Answer:
+set the "total integer" to 0
+
+set counter to 0
+
+Request user to input an integer
+	Store each number under a variable called "integer"
+
+With each integer that is inputted, increase "counter" by 1
+
+	If an inputted integer/number = 0, 
+	stop
+
+Determine the total counter number (n)
+
+If counter > 0
+
+Calculate the arithmetic average, by dividing the sum of the inputted intergers by the total counter (n)
+
+Print the arithmatic average 
+
+
+Task 1.4: An algorithm that reads a grocery list and prints out the products (in
+alphabetical order) that are still left to buy.
+
+Answer:
+Set variable as grocery_list (grocery_list is divided into two columns: item and quantity)
+
+Request user to input grocery item by name
+	Store item under variable named "grocery_list" 
+
+Request user to input item quantity (>=0)
+	Store item under variable named "grocery_list" 
+
+Arrange the list in alphabetical order
+
+Set another variable as empty_grocerylist
+
+
+
+If item quantity = 0, add to empty_grocerylist (item still needs to be bought)
+Else item quantity > 0, store to grocery list (item is already in the basket)
+
+Print empty_grocerylist
+
+
+Task 1.5: An algorithm for the flowchart on the following page
+
+Start
+
+Get X
+
+Get Y
+
+Set
+	S = X + Y
+	A = S/2
+	P = X x Y
+Print S
+Print A
+Print P
+
+Stop
+
